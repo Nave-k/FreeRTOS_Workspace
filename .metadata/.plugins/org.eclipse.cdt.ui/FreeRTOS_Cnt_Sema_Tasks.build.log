@@ -1,0 +1,24 @@
+19:27:32 **** Incremental Build of configuration Debug for project FreeRTOS_Cnt_Sema_Tasks ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Core/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS/include" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS/portable/GCC/ARM_CM7/r0p1" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS/portable/MemMang" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/SEGGER/Config" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/SEGGER/OS" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/SEGGER/SEGGER" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:183:5: warning: "/*" within comment [-Wcomment]
+  183 |     /* USER CODE END WHILE */
+      |      
+../Core/Src/main.c:121:14: warning: unused variable 'status' [-Wunused-variable]
+  121 |   BaseType_t status;
+      |              ^~~~~~
+arm-none-eabi-gcc -o "FreeRTOS_Cnt_Sema_Tasks.elf" @"objects.list"   -mcpu=cortex-m7 -T"D:\Workspace\RTOS_Workspace\FreeRTOS_Workspace\FreeRTOS_Cnt_Sema_Tasks\STM32H753ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="FreeRTOS_Cnt_Sema_Tasks.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: FreeRTOS_Cnt_Sema_Tasks.elf
+ 
+arm-none-eabi-size   FreeRTOS_Cnt_Sema_Tasks.elf 
+arm-none-eabi-objdump -h -S  FreeRTOS_Cnt_Sema_Tasks.elf  > "FreeRTOS_Cnt_Sema_Tasks.list"
+   text	   data	    bss	    dec	    hex	filename
+  43496	    132	  69716	 113344	  1bac0	FreeRTOS_Cnt_Sema_Tasks.elf
+Finished building: default.size.stdout
+ 
+Finished building: FreeRTOS_Cnt_Sema_Tasks.list
+ 
+
+19:27:34 Build Finished. 0 errors, 2 warnings. (took 1s.652ms)
+

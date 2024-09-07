@@ -1,0 +1,8 @@
+task_handler.c:21:6:process_command	5
+task_handler.c:44:5:extract_command	4
+task_handler.c:66:6:cmd_handler_task	2
+task_handler.c:83:6:menu_task	6
+task_handler.c:138:6:print_task	1
+task_handler.c:148:6:led_task	7
+task_handler.c:194:9:get_number	2
+task_handler.c:204:6:rtc_task	22

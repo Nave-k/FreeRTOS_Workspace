@@ -1,0 +1,17 @@
+02:10:29 **** Incremental Build of configuration Debug for project 007_Queues_and_timers ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/syscalls.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Core/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS/include" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS/portable/GCC/ARM_CM7/r0p1" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS/portable/MemMang" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/SEGGER/Config" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/SEGGER/OS" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/SEGGER/SEGGER" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/syscalls.d" -MT"Core/Src/syscalls.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Core/Src/syscalls.o"
+arm-none-eabi-gcc -o "007_Queues_and_timers.elf" @"objects.list"   -mcpu=cortex-m7 -T"D:\Workspace\RTOS_Workspace\FreeRTOS_Workspace\007_Queues_and_timers\STM32H753ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="007_Queues_and_timers.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 007_Queues_and_timers.elf
+ 
+arm-none-eabi-size   007_Queues_and_timers.elf 
+arm-none-eabi-objdump -h -S  007_Queues_and_timers.elf  > "007_Queues_and_timers.list"
+   text	   data	    bss	    dec	    hex	filename
+  56516	    160	  69208	 125884	  1ebbc	007_Queues_and_timers.elf
+Finished building: default.size.stdout
+ 
+Finished building: 007_Queues_and_timers.list
+ 
+
+02:10:30 Build Finished. 0 errors, 0 warnings. (took 1s.333ms)
+

@@ -1,0 +1,13 @@
+2023-10-10 22:54:13,955 [INFO] Activator:176 - 
+
+
+2023-10-10 22:54:13,966 [INFO] Activator:177 - !SESSION log4j initialized
+2023-10-10 22:54:23,053 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2023-10-10 22:55:02,791 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2023-10-10 22:55:02,791 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2023-10-10 22:55:02,793 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2023-10-10 23:02:33,759 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] StartTraceHandler.execute(), success : Collect=true
+2023-10-10 23:02:36,660 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] StartTraceHandler.execute(), success : Collect=false
+2023-10-10 23:02:50,425 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] StartTraceHandler.execute(), success : Collect=true
+2023-10-10 23:02:51,637 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] StartTraceHandler.execute(), success : Collect=false
+2023-10-10 23:02:52,707 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] StartTraceHandler.execute(), success : Collect=true

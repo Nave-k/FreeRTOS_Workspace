@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Delete resource &apos;007_Queues_and_timers/Core/Src/rtc.c&apos;" deleteContents="false" description="Delete resource &apos;007_Queues_and_timers/Core/Src/rtc.c&apos;" element1="/007_Queues_and_timers/Core/Src/rtc.c" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1721472346630"/>&#x0A;<refactoring comment="Delete resource &apos;007_Queues_and_timers/Core/Src/rtc&apos;" deleteContents="false" description="Delete resource &apos;007_Queues_and_timers/Core/Src/rtc&apos;" element1="/007_Queues_and_timers/Core/Src/rtc" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1721472372630"/>
+</session>

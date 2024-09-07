@@ -1,0 +1,16 @@
+2024-08-17 17:09:44,750 [INFO] Activator:176 - 
+
+
+2024-08-17 17:09:44,757 [INFO] Activator:177 - !SESSION log4j initialized
+2024-08-17 17:09:53,040 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2024-08-17 17:13:07,271 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2024-08-17 17:13:07,273 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2024-08-17 17:13:07,274 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2024-08-17 20:20:01,285 [INFO] Activator:176 - 
+
+
+2024-08-17 20:20:01,288 [INFO] Activator:177 - !SESSION log4j initialized
+2024-08-17 20:20:12,382 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2024-08-17 20:20:36,533 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2024-08-17 20:20:36,534 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2024-08-17 20:20:36,536 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.

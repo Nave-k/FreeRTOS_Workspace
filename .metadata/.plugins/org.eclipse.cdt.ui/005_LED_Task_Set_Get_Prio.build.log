@@ -1,0 +1,20 @@
+22:00:16 **** Incremental Build of configuration Debug for project 005_LED_Task_Set_Get_Prio ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Core/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS/include" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS/portable/GCC/ARM_CM7/r0p1" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/FreeRTOS/portable/MemMang" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/SEGGER/Config" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/SEGGER/OS" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/Common/ThirdParty/SEGGER/SEGGER" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:57:13: warning: 'Green_LED_Handler' declared 'static' but never defined [-Wunused-function]
+   57 | static void Green_LED_Handler(void *param);
+      |             ^~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "005_LED_Task_Set_Get_Prio.elf" @"objects.list"   -mcpu=cortex-m7 -T"D:\Workspace\RTOS_Workspace\FreeRTOS_Workspace\005_LED_Task_Set_Get_Prio\STM32H753ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="005_LED_Task_Set_Get_Prio.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 005_LED_Task_Set_Get_Prio.elf
+ 
+arm-none-eabi-size   005_LED_Task_Set_Get_Prio.elf 
+arm-none-eabi-objdump -h -S  005_LED_Task_Set_Get_Prio.elf  > "005_LED_Task_Set_Get_Prio.list"
+   text	   data	    bss	    dec	    hex	filename
+  22240	     32	 200200	 222472	  36508	005_LED_Task_Set_Get_Prio.elf
+Finished building: default.size.stdout
+ 
+Finished building: 005_LED_Task_Set_Get_Prio.list
+ 
+
+22:00:18 Build Finished. 0 errors, 1 warnings. (took 2s.717ms)
+

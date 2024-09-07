@@ -1,0 +1,14 @@
+../Core/Src/led_effect.c:11:6:led_effect_stop	24	static
+../Core/Src/led_effect.c:17:6:led_effect	32	static
+../Core/Src/led_effect.c:23:6:turn_off_all_leds	8	static
+../Core/Src/led_effect.c:31:6:turn_on_all_leds	8	static
+../Core/Src/led_effect.c:38:6:turn_off_red_leds	8	static
+../Core/Src/led_effect.c:43:6:turn_on_red_leds	8	static
+../Core/Src/led_effect.c:48:6:turn_off_yellow_leds	8	static
+../Core/Src/led_effect.c:53:6:turn_on_yellow_leds	8	static
+../Core/Src/led_effect.c:58:6:turn_off_green_leds	8	static
+../Core/Src/led_effect.c:63:6:turn_on_green_leds	8	static
+../Core/Src/led_effect.c:68:6:LED_effect1	8	static
+../Core/Src/led_effect.c:74:6:LED_effect2	8	static
+../Core/Src/led_effect.c:80:6:LED_effect3	8	static
+../Core/Src/led_effect.c:86:6:LED_effect4	8	static

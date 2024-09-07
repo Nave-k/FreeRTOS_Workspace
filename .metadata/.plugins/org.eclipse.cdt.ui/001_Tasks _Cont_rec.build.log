@@ -1,0 +1,7 @@
+22:16:35 **** Incremental Build of configuration Default for project 001_Tasks _Cont_rec ****
+make all 
+make: *** No rule to make target 'all'.  Stop.
+"make all" terminated with exit code 2. Build might be incomplete.
+
+22:16:35 Build Failed. 1 errors, 0 warnings. (took 158ms)
+

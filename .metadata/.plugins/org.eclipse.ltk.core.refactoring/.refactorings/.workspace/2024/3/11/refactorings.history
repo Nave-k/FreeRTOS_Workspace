@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;007_Queues_and_timers/Core/Src/led_effect.c&apos;" deleteContents="false" description="Delete resource &apos;007_Queues_and_timers/Core/Src/led_effect.c&apos;" element1="/007_Queues_and_timers/Core/Src/led_effect.c" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1710589777420"/>
+</session>

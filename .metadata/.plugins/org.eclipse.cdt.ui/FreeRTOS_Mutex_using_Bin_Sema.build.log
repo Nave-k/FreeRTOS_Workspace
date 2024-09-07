@@ -1,0 +1,10 @@
+19:17:32 **** Incremental Build of configuration Debug for project FreeRTOS_Mutex_using_Bin_Sema ****
+make -j12 all 
+arm-none-eabi-size   FreeRTOS_Mutex_using_Bin_Sema.elf 
+   text	   data	    bss	    dec	    hex	filename
+  43644	    132	  69716	 113492	  1bb54	FreeRTOS_Mutex_using_Bin_Sema.elf
+Finished building: default.size.stdout
+ 
+
+19:17:32 Build Finished. 0 errors, 0 warnings. (took 476ms)
+

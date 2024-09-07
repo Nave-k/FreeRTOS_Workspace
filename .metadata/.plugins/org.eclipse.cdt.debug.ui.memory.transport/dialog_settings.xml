@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="EXPORT_DIALOG">
+		<item key="Start" value="0x240106a0"/>
+		<item key="End" value="0x240306a0"/>
+		<item key="Initial address" value="0x240106a0"/>
+		<item key="File" value="D:\Workspace\RTOS_Workspace\FreeRTOS_Workspace\Records\006_LED_Task_Prio_Switch_own_impl.SVdat"/>
+		<item key="SELECTED_EXPORTER" value="rawbinary"/>
+	</section>
+	<section name="IMPORT_DIALOG">
+		<item key="Start" value="0x24005794"/>
+		<item key="Initial address" value="0x24005794"/>
+		<item key="File" value=""/>
+		<item key="ScrollToStart" value="false"/>
+	</section>
+</section>

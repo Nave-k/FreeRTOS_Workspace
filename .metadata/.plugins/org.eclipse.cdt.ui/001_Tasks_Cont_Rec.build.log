@@ -1,0 +1,36 @@
+23:44:09 **** Incremental Build of configuration Debug for project 001_Tasks_Cont_Rec ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Core/Inc -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/001_Tasks_Cont_Rec/ThirdParty/FreeRTOS" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/001_Tasks_Cont_Rec/ThirdParty/FreeRTOS/include" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/001_Tasks_Cont_Rec/ThirdParty/FreeRTOS/portable/GCC/ARM_CM7/r0p1" -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/001_Tasks_Cont_Rec/ThirdParty/SEGGER/OS" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/001_Tasks_Cont_Rec/ThirdParty/SEGGER/Config" -I"D:/Workspace/RTOS_Workspace/FreeRTOS_Workspace/001_Tasks_Cont_Rec/ThirdParty/SEGGER/SEGGER" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:97:3: warning: implicit declaration of function 'SEGGER_UART_init'; did you mean 'SEGGER_UART_REC'? [-Wimplicit-function-declaration]
+   97 |   SEGGER_UART_init(250000);
+      |   ^~~~~~~~~~~~~~~~
+      |   SEGGER_UART_REC
+../Core/Src/main.c: In function 'Task1_Handler':
+../Core/Src/main.c:314:3: warning: implicit declaration of function 'snprintf' [-Wimplicit-function-declaration]
+  314 |   snprintf(T1msg, sizeof(T1msg), (char*)param);
+      |   ^~~~~~~~
+../Core/Src/main.c:314:3: warning: incompatible implicit declaration of built-in function 'snprintf'
+../Core/Src/main.c:26:1: note: include '<stdio.h>' or provide a declaration of 'snprintf'
+   25 | #include "task.h"
+  +++ |+#include <stdio.h>
+   26 | /* USER CODE END Includes */
+../Core/Src/main.c: In function 'Task2_Handler':
+../Core/Src/main.c:328:3: warning: incompatible implicit declaration of built-in function 'snprintf'
+  328 |   snprintf(T2msg, sizeof(T2msg), (char*)param);
+      |   ^~~~~~~~
+../Core/Src/main.c:328:3: note: include '<stdio.h>' or provide a declaration of 'snprintf'
+arm-none-eabi-gcc -o "001_Tasks_Cont_Rec.elf" @"objects.list"   -mcpu=cortex-m7 -T"D:\Workspace\RTOS_Workspace\FreeRTOS_Workspace\001_Tasks_Cont_Rec\STM32H753ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="001_Tasks_Cont_Rec.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: 001_Tasks_Cont_Rec.elf
+ 
+arm-none-eabi-size   001_Tasks_Cont_Rec.elf 
+arm-none-eabi-objdump -h -S  001_Tasks_Cont_Rec.elf  > "001_Tasks_Cont_Rec.list"
+   text	   data	    bss	    dec	    hex	filename
+  27880	    140	  28244	  56264	   dbc8	001_Tasks_Cont_Rec.elf
+Finished building: default.size.stdout
+ 
+Finished building: 001_Tasks_Cont_Rec.list
+ 
+
+23:44:10 Build Finished. 0 errors, 4 warnings. (took 1s.511ms)
+

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;007_Queues_and_timers/Core/Src/led_effect&apos; to &apos;led_effect.c&apos;" description="Rename resource &apos;led_effect&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Core/Src/led_effect" name="led_effect.c" stamp="1710589758115" updateReferences="true"/>
+</session>

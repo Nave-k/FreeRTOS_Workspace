@@ -1,0 +1,10 @@
+23:22:33 **** Incremental Build of configuration Debug for project 002_LED_Tasks ****
+make -j12 all 
+arm-none-eabi-size   002_LED_Tasks.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22456	     32	  28216	  50704	   c610	002_LED_Tasks.elf
+Finished building: default.size.stdout
+ 
+
+23:22:34 Build Finished. 0 errors, 0 warnings. (took 682ms)
+

@@ -1,0 +1,69 @@
+2023-10-14 11:53:25,929 [INFO] Activator:176 - 
+
+
+2023-10-14 11:53:25,937 [INFO] Activator:177 - !SESSION log4j initialized
+2023-10-14 11:53:35,270 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2023-10-14 11:53:58,972 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2023-10-14 11:53:58,973 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2023-10-14 11:53:58,976 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2023-10-14 12:25:39,025 [INFO] Activator:176 - 
+
+
+2023-10-14 12:25:39,028 [INFO] Activator:177 - !SESSION log4j initialized
+2023-10-14 12:25:43,435 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2023-10-14 12:26:05,396 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2023-10-14 12:26:05,397 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2023-10-14 12:26:05,399 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2023-10-14 12:28:24,423 [INFO] Activator:176 - 
+
+
+2023-10-14 12:28:24,426 [INFO] Activator:177 - !SESSION log4j initialized
+2023-10-14 12:28:28,243 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2023-10-14 12:29:02,993 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2023-10-14 12:29:02,994 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2023-10-14 12:29:02,996 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2023-10-14 12:41:01,523 [INFO] Activator:176 - 
+
+
+2023-10-14 12:41:01,526 [INFO] Activator:177 - !SESSION log4j initialized
+2023-10-14 12:41:08,267 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2023-10-14 12:41:53,767 [INFO] Activator:176 - 
+
+
+2023-10-14 12:41:53,770 [INFO] Activator:177 - !SESSION log4j initialized
+2023-10-14 12:41:59,610 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2023-10-14 12:42:21,500 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2023-10-14 12:42:21,501 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2023-10-14 12:42:21,503 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2023-10-14 12:43:14,403 [INFO] Activator:176 - 
+
+
+2023-10-14 12:43:14,406 [INFO] Activator:177 - !SESSION log4j initialized
+2023-10-14 12:43:20,688 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2023-10-14 12:43:42,568 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2023-10-14 12:43:42,569 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2023-10-14 12:43:42,573 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2023-10-14 13:11:07,324 [INFO] Activator:176 - 
+
+
+2023-10-14 13:11:07,326 [INFO] Activator:177 - !SESSION log4j initialized
+2023-10-14 13:11:14,157 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2023-10-14 13:11:36,566 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2023-10-14 13:11:36,568 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2023-10-14 13:11:36,570 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2023-10-14 13:39:15,970 [INFO] Activator:176 - 
+
+
+2023-10-14 13:39:15,972 [INFO] Activator:177 - !SESSION log4j initialized
+2023-10-14 13:39:19,567 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2023-10-14 13:39:40,877 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2023-10-14 13:39:40,877 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2023-10-14 13:39:40,879 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2023-10-14 17:01:17,381 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option com.st.stm32cube.ide.mcu.gnu.managedbuild.option.target_mcu.1267751043.1051983793 uses a null category that is invalid in its context. The option was ignored.
+2023-10-14 17:01:17,386 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option com.st.stm32cube.ide.mcu.gnu.managedbuild.option.target_cpuid.11851355.1012033014 uses a null category that is invalid in its context. The option was ignored.
+2023-10-14 17:01:17,391 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option com.st.stm32cube.ide.mcu.gnu.managedbuild.option.target_coreid.517870848.1369350598 uses a null category that is invalid in its context. The option was ignored.
+2023-10-14 17:01:17,397 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option com.st.stm32cube.ide.mcu.gnu.managedbuild.option.fpu.1326019484.1913473064 uses a null category that is invalid in its context. The option was ignored.
+2023-10-14 17:01:17,401 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option com.st.stm32cube.ide.mcu.gnu.managedbuild.option.floatabi.66871162.788327607 uses a null category that is invalid in its context. The option was ignored.
+2023-10-14 17:01:17,407 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option com.st.stm32cube.ide.mcu.gnu.managedbuild.option.target_board.994705239.150990211 uses a null category that is invalid in its context. The option was ignored.
+2023-10-14 17:01:17,411 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option com.st.stm32cube.ide.mcu.gnu.managedbuild.option.defaults.1868953214.612800063 uses a null category that is invalid in its context. The option was ignored.
+2023-10-14 17:01:17,416 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option com.st.stm32cube.ide.mcu.debug.option.cpuclock.1053247009.1100094891 uses a null category that is invalid in its context. The option was ignored.

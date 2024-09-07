@@ -1,0 +1,10 @@
+14:17:33 **** Incremental Build of configuration Debug for project 006_LED_Task_Idle_Hook_Low_pwr_mode_switch ****
+make -j12 all 
+arm-none-eabi-size   006_LED_Task_Idle_Hook_Low_pwr_mode_switch.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22148	     32	 155192	 177372	  2b4dc	006_LED_Task_Idle_Hook_Low_pwr_mode_switch.elf
+Finished building: default.size.stdout
+ 
+
+14:17:34 Build Finished. 0 errors, 0 warnings. (took 473ms)
+

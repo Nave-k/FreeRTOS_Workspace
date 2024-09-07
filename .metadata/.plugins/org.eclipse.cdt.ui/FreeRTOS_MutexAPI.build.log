@@ -1,0 +1,10 @@
+17:49:17 **** Incremental Build of configuration Debug for project FreeRTOS_MutexAPI ****
+make -j12 all 
+arm-none-eabi-size   FreeRTOS_MutexAPI.elf 
+   text	   data	    bss	    dec	    hex	filename
+  45184	    132	  69540	 114856	  1c0a8	FreeRTOS_MutexAPI.elf
+Finished building: default.size.stdout
+ 
+
+17:49:18 Build Finished. 0 errors, 0 warnings. (took 511ms)
+

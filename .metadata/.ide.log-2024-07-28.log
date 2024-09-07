@@ -1,0 +1,16 @@
+2024-07-28 19:38:05,530 [INFO] Activator:176 - 
+
+
+2024-07-28 19:38:05,537 [INFO] Activator:177 - !SESSION log4j initialized
+2024-07-28 19:38:14,927 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2024-07-28 19:38:39,746 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2024-07-28 19:38:39,747 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2024-07-28 19:38:39,749 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2024-07-28 19:48:01,860 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option fr.ac6.managedbuild.option.gnu.cross.mcu.1947419152 uses a null category that is invalid in its context. The option was ignored.
+2024-07-28 19:48:01,868 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option fr.ac6.managedbuild.option.gnu.cross.fpu.1165881043 uses a null category that is invalid in its context. The option was ignored.
+2024-07-28 19:48:01,875 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option fr.ac6.managedbuild.option.gnu.cross.floatabi.29117250 uses a null category that is invalid in its context. The option was ignored.
+2024-07-28 19:48:01,880 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option fr.ac6.managedbuild.option.gnu.cross.board.469058725 uses a null category that is invalid in its context. The option was ignored.
+2024-07-28 19:48:01,923 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option fr.ac6.managedbuild.option.gnu.cross.mcu.2020399737 uses a null category that is invalid in its context. The option was ignored.
+2024-07-28 19:48:01,929 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option fr.ac6.managedbuild.option.gnu.cross.fpu.906366420 uses a null category that is invalid in its context. The option was ignored.
+2024-07-28 19:48:01,937 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option fr.ac6.managedbuild.option.gnu.cross.floatabi.779923141 uses a null category that is invalid in its context. The option was ignored.
+2024-07-28 19:48:01,941 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Managed Build system manifest file error: Option fr.ac6.managedbuild.option.gnu.cross.board.1878935188 uses a null category that is invalid in its context. The option was ignored.

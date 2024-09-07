@@ -1,0 +1,9 @@
+2024-07-29 00:09:26,304 [INFO] Activator:176 - 
+
+
+2024-07-29 00:09:26,310 [INFO] Activator:177 - !SESSION log4j initialized
+2024-07-29 00:09:35,034 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2024-07-29 00:09:58,875 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+2024-07-29 00:09:58,876 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: Defaulting to no-operation (NOP) logger implementation
+2024-07-29 00:09:58,878 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+2024-07-29 00:50:53,380 [ERROR] ConfigurationRetriever:142 - IOException on connection: Read timed out
